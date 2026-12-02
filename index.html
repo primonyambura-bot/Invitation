@@ -1,0 +1,265 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PRIMO | Graduation Access System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <h2>PRIMO // SECURE NETWORK</h2>
+        <span class="system-status">SYSTEM ONLINE</span>
+    </header>
+
+    <main class="main-container">
+
+        <!-- LEFT SIDE: CLASSIFIED MESSAGE -->
+        <section class="classified-panel">
+
+            <p class="classified-label">[CLASSIFIED: EVENT]</p>
+
+            <h1>SYSTEM ALERT:</h1>
+
+            <h3>A MILESTONE HAS BEEN DETECTED.</h3>
+
+            <h2 class="access-granted">ACCESS GRANTED.</h2>
+
+            <p>
+                After years of research, troubleshooting,
+                system upgrades, debugging and securing
+                knowledge, the mission has finally been completed.
+            </p>
+
+            <p>
+                You have been identified as an authorised
+                guest to witness and celebrate this milestone.
+            </p>
+
+            <h3 class="degree-status">
+                STATUS: DEGREE SUCCESSFULLY DEPLOYED.
+            </h3>
+
+            <p>
+                Your presence is the final piece of this
+                successful system integration.
+            </p>
+
+        </section>
+
+        <!-- RIGHT SIDE: AUTHENTICATION -->
+        <section class="authentication-panel">
+
+            <h2>IDENTITY VERIFICATION</h2>
+
+            <p>AUTHORISED PERSONNEL ONLY</p>
+
+            
+<div class="login-box">
+
+    <h3>SECURITY CHECKPOINT</h3>
+
+    <p>Answer all five questions to verify your identity.</p>
+
+    <form id="security-form">
+
+        <div class="form-group">
+            <label for="age">01. HOW OLD AM I?</label>
+            <input
+                type="text"
+                id="age"
+                placeholder="Enter your answer"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="subject">02. WHAT IS MY FAVOURITE SUBJECT?</label>
+            <input
+                type="text"
+                id="subject"
+                placeholder="Enter your answer"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="moment">03. WHAT IS MY PROUDEST MOMENT?</label>
+            <input
+                type="text"
+                id="moment"
+                placeholder="Enter your answer"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="food">04. WHAT IS MY FAVOURITE FOOD?</label>
+            <input
+                type="text"
+                id="food"
+                placeholder="Enter your answer"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="hobby">05. WHAT IS MY HOBBY?</label>
+            <input
+                type="text"
+                id="hobby"
+                placeholder="Enter your answer"
+                required
+            >
+        </div>
+
+        <button type="submit">
+            VERIFY IDENTITY
+        </button>
+
+    </form>
+
+  <div id="result-message" class="waiting-message">
+    AWAITING USER INPUT...
+</div>
+
+<div id="password-box" hidden>
+    <h3>ACCESS GRANTED</h3>
+
+    <p>Your identity has been verified successfully.</p>
+
+    <p>YOUR ACCESS PASSWORD:</p>
+
+    <h2 id="access-password">PRIMO-2026-ACCESS</h2>
+</div>
+</div>
+
+
+        </section>
+
+    </main>
+
+
+<!-- PASSWORD AUTHENTICATION PAGE -->
+
+<section id="password-section" hidden>
+
+    <div class="password-card">
+
+        <p class="password-label">
+            [ENCRYPTED ACCESS TERMINAL]
+        </p>
+
+        <h1>SECONDARY AUTHENTICATION</h1>
+
+        <div class="security-line"></div>
+
+        <h2>IDENTITY CONFIRMED</h2>
+
+        <p>
+            Your identity has been successfully verified.
+        </p>
+
+        <p>
+            Enter the secret access password to unlock
+            the secret invitation.
+        </p>
+
+        <div class="password-hint">
+    <span>YOUR ACCESS PASSWORD</span>
+    <h2>PRIMO-2026-ACCESS</h2>
+</div>
+
+
+        <form id="password-form">
+
+            <label for="secret-password">
+                ENTER ACCESS PASSWORD
+            </label>
+
+            <input
+                type="password"
+                id="secret-password"
+                placeholder="Enter your secret password"
+                required
+            >
+
+            <button type="submit">
+                UNLOCK INVITATION
+            </button>
+
+        </form>
+
+        <p id="password-result"></p>
+
+        <p class="password-footer">
+            SECURITY LEVEL: TWO-FACTOR ACCESS
+        </p>
+
+    </div>
+
+</section>
+
+<section id="invitation-section" hidden>
+    <div class="invitation-card">
+
+        <p class="invitation-label">[ CLASSIFIED: GRADUATION EVENT ]</p>
+
+        <h1>MISSION ACCOMPLISHED</h1>
+
+        <div class="security-line"></div>
+
+        <p class="invitation-intro">
+            You are officially invited to celebrate
+            a major milestone!
+        </p>
+
+        <h2>PRIMO</h2>
+
+        <p class="degree">
+            Bachelor of Information Security and Forensics
+        </p>
+
+        <div class="event-details">
+            <p><strong>DATE:</strong> 6 December 2026</p>
+            <p><strong>TIME:</strong> 2:00 PM</p>
+            <p><strong>VENUE:</strong> Pinewood No. 18, Kenyatta Road</p>
+            <p><strong>RSVP:</strong> 0113804645</p>
+        </div>
+
+        <p class="invitation-message">
+            Your presence will make this celebration
+            even more special. I look forward to celebrating
+            this achievement with you!
+        </p>
+
+        <p class="invitation-footer">
+            STATUS: GRADUATION SUCCESSFULLY DEPLOYED.
+        </p>
+
+    </div>
+</section>
+
+    <!-- QR CODE AREA -->
+    <section class="qr-section">
+        <h3>SCAN TO DECRYPT</h3>
+
+        <div class="qr-placeholder">
+            QR CODE WILL APPEAR HERE
+        </div>
+    </section>
+
+    <footer>
+        ENCRYPTED CONNECTION // UNAUTHORISED ACCESS PROHIBITED
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

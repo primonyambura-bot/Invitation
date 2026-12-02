@@ -1,0 +1,640 @@
+
+/* GENERAL PAGE SETTINGS */
+
+/* GENERAL PAGE SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #020502;
+    color: #d5ffd5;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* NEON GREEN COLOUR */
+
+:root {
+    --neon-green: #39ff14;
+    --dark-green: #0a260a;
+}
+
+/* TOP NAVIGATION BAR */
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--neon-green);
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.top-bar h2 {
+    color: var(--neon-green);
+    letter-spacing: 3px;
+    font-size: 18px;
+    text-shadow: 0 0 10px var(--neon-green);
+}
+
+.system-status {
+    color: var(--neon-green);
+    border: 1px solid var(--neon-green);
+    padding: 8px 15px;
+    font-size: 12px;
+}
+
+/* MAIN TWO-PANEL LAYOUT */
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* CLASSIFIED PANEL */
+
+.classified-panel,
+.authentication-panel {
+    background: rgba(5, 20, 5, 0.8);
+    border: 1px solid var(--neon-green);
+    padding: 35px;
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.15);
+}
+
+.classified-panel h1 {
+    color: var(--neon-green);
+    font-size: 38px;
+    margin: 20px 0 10px;
+    text-shadow: 0 0 12px var(--neon-green);
+}
+
+.classified-panel h3 {
+    color: var(--neon-green);
+    margin-bottom: 20px;
+}
+
+.classified-label {
+    color: var(--neon-green);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.access-granted {
+    color: var(--neon-green);
+    margin: 30px 0 15px;
+}
+
+.classified-panel p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.degree-status {
+    border-left: 3px solid var(--neon-green);
+    padding-left: 12px;
+    margin-top: 25px;
+}
+
+/* AUTHENTICATION PANEL */
+
+.authentication-panel h2 {
+    color: var(--neon-green);
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px var(--neon-green);
+}
+
+.authentication-panel > p {
+    color: #8dff8d;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.login-box {
+    border: 1px solid #287d28;
+    padding: 25px;
+    margin-top: 35px;
+    background: #071007;
+}
+
+.login-box h3 {
+    color: var(--neon-green);
+    margin-bottom: 20px;
+}
+
+.login-box p {
+    line-height: 1.7;
+}
+
+.waiting-message {
+    color: var(--neon-green);
+    margin-top: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* QR CODE AREA */
+
+.qr-section {
+    text-align: center;
+    margin: 45px auto 30px;
+}
+
+.qr-section h3 {
+    color: var(--neon-green);
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.qr-placeholder {
+    border: 1px dashed var(--neon-green);
+    width: 180px;
+    height: 180px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--neon-green);
+    font-size: 12px;
+    padding: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #287d28;
+    padding-top: 20px;
+    text-align: center;
+    color: var(--neon-green);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE SCREEN SUPPORT */
+
+@media (max-width: 750px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    .top-bar {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .classified-panel,
+    .authentication-panel {
+        padding: 22px;
+    }
+
+    .classified-panel h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* AUTHENTICATION FORM */
+
+.form-group {
+    margin-top: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #39ff14;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    background: #020802;
+    border: 1px solid #287d28;
+    color: #ffffff;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    border-color: #39ff14;
+    box-shadow: 0 0 10px rgba(57, 255, 20, 0.4);
+}
+
+.form-group input::placeholder {
+    color: #668866;
+}
+
+/* VERIFY BUTTON */
+
+#security-form button {
+    width: 100%;
+    margin-top: 30px;
+    padding: 15px;
+    background: #092009;
+    border: 1px solid #39ff14;
+    color: #39ff14;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#security-form button:hover {
+    background: #39ff14;
+    color: #000000;
+    box-shadow: 0 0 20px #39ff14;
+}
+
+/* AUTHENTICATION RESULTS */
+
+#result-message {
+    margin-top: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.access-denied {
+    color: #ff3333;
+    text-shadow: 0 0 10px red;
+}
+
+.access-success {
+    color: #39ff14;
+    text-shadow: 0 0 12px #39ff14;
+}
+
+#password-box {
+    margin-top: 25px;
+    padding: 20px;
+    border: 1px solid #39ff14;
+    background: #071707;
+    text-align: center;
+}
+
+#password-box h3 {
+    color: #39ff14;
+    margin-bottom: 15px;
+}
+
+#password-box p {
+    margin-bottom: 15px;
+}
+
+#access-password {
+    color: #39ff14;
+    font-size: 20px;
+    text-shadow: 0 0 10px #39ff14;
+    overflow-wrap: anywhere;
+}
+
+
+/* GRADUATION INVITATION SECTION */
+
+#invitation-section {
+    max-width: 900px;
+    margin: 60px auto;
+}
+
+/* INVITATION CARD */
+
+.invitation-card {
+    background: linear-gradient(145deg, #061306, #020502);
+    border: 2px solid #39ff14;
+    padding: 45px 35px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(57, 255, 20, 0.25);
+}
+
+/* ANIMATION WHEN INVITATION APPEARS */
+
+.invitation-reveal {
+    animation: revealInvitation 1.2s ease forwards;
+}
+
+@keyframes revealInvitation {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* INVITATION TEXT */
+
+.invitation-classification {
+    color: #39ff14;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.invitation-card h1 {
+    color: #39ff14;
+    font-size: 38px;
+    text-shadow: 0 0 15px #39ff14;
+    margin-bottom: 20px;
+}
+
+.invitation-card h2 {
+    color: #39ff14;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.invitation-subtitle {
+    color: #b8ffb8;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.degree-title {
+    color: #d5ffd5;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* DIVIDER */
+
+.invitation-divider {
+    height: 1px;
+    background: #39ff14;
+    margin: 25px auto;
+    width: 80%;
+    box-shadow: 0 0 8px #39ff14;
+}
+
+/* EVENT DETAILS */
+
+.invitation-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.detail-item {
+    border: 1px solid #287d28;
+    background: #071007;
+    padding: 20px;
+}
+
+.detail-item span {
+    display: block;
+    color: #39ff14;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.detail-item strong {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* INVITATION MESSAGE */
+
+.invitation-message {
+    color: #d5ffd5;
+    line-height: 1.8;
+    margin: 30px 0;
+}
+
+
+/* PASSWORD AUTHENTICATION PAGE */
+
+#password-section {
+    max-width: 700px;
+    margin: 60px auto;
+}
+
+.password-card {
+    background: linear-gradient(145deg, #061306, #020502);
+    border: 2px solid #39ff14;
+    padding: 45px 35px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(57, 255, 20, 0.25);
+}
+
+.password-label {
+    color: #39ff14;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.password-card h1 {
+    color: #39ff14;
+    font-size: 28px;
+    text-shadow: 0 0 12px #39ff14;
+    margin-bottom: 25px;
+}
+
+.password-card h2 {
+    color: #39ff14;
+    margin: 25px 0;
+}
+
+.password-card p {
+    color: #d5ffd5;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.security-line {
+    height: 1px;
+    background: #39ff14;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 0 8px #39ff14;
+}
+
+#password-form {
+    margin-top: 30px;
+}
+
+#password-form label {
+    display: block;
+    color: #39ff14;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+#secret-password {
+    width: 100%;
+    padding: 15px;
+    background: #020802;
+    border: 1px solid #39ff14;
+    color: white;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+#secret-password:focus {
+    box-shadow: 0 0 12px #39ff14;
+}
+
+#password-form button {
+    width: 100%;
+    padding: 15px;
+    background: #092009;
+    border: 1px solid #39ff14;
+    color: #39ff14;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+#password-form button:hover {
+    background: #39ff14;
+    color: black;
+    box-shadow: 0 0 15px #39ff14;
+}
+
+#password-result {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.password-footer {
+    color: #39ff14 !important;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+    .password-card {
+        padding: 25px 15px;
+    }
+
+    .password-card h1 {
+        font-size: 22px;
+    }
+}
+
+/* DISPLAYED ACCESS PASSWORD */
+
+.password-hint {
+    border: 1px dashed #39ff14;
+    background: #071707;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+.password-hint span {
+    display: block;
+    color: #39ff14;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.password-hint h2 {
+    color: #39ff14;
+    font-size: 22px;
+    text-shadow: 0 0 12px #39ff14;
+    overflow-wrap: anywhere;
+}
+
+.invitation-card {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 40px;
+    text-align: center;
+    background: #050805;
+    border: 2px solid #39ff14;
+    box-shadow: 0 0 20px #39ff14;
+}
+
+.invitation-label {
+    color: #39ff14;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.invitation-card h1 {
+    color: #39ff14;
+    text-shadow: 0 0 15px #39ff14;
+    margin: 25px 0;
+}
+
+.invitation-card h2 {
+    color: #39ff14;
+    font-size: 38px;
+    letter-spacing: 5px;
+    margin: 25px 0;
+}
+
+.invitation-intro,
+.invitation-message {
+    color: #ffffff;
+    line-height: 1.8;
+}
+
+.degree {
+    color: #39ff14;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.event-details {
+    border: 1px dashed #39ff14;
+    padding: 20px;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.event-details p {
+    color: white;
+    line-height: 1.8;
+}
+
+.event-details strong {
+    color: #39ff14;
+}
+
+.invitation-footer {
+    color: #39ff14;
+    margin-top: 30px;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.invitation-reveal {
+    animation: invitationAppear 1.2s ease;
+}
+
+@keyframes invitationAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
